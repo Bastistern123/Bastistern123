@@ -15,10 +15,6 @@
     <td><b>SkyBlock AH Analytics</b></td>
     <td>Dashboard for Tracking Hypixel SkyBlock auction house data (Coop)</td>
   </tr>
-  <tr>
-    <td><b>Mc-Archive</b></td>
-    <td>Local NameMC-style archive for Minecraft profiles & friends</td>
-  </tr>
 </table>
 
 ---
