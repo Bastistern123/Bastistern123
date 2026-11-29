@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg?v=3" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg?v=3" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok.svg?v=3" alt="TikTok" /></a>
+  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord-btn.svg" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify-btn.svg" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok-btn.svg" alt="TikTok" /></a>
 </p>
 
 <p align="center">
