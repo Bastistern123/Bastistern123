@@ -19,26 +19,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 SkyBlock AH Analytics</h3>
-      <sub><code>in progress</code></sub>
-      <p>Dashboard for tracking Hypixel SkyBlock auction house data for my coop — prices, trends and flips at a glance.</p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🎵 span</h3>
       <sub><code>Python</code></sub>
       <p>Shows what you're playing in YouTube Music on your Discord profile — from your Android phone or your Windows/Linux PC.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>⬇️ siphon</h3>
       <sub><code>Python</code></sub>
       <p>Save video and audio from the web without touching the command line. A friendly desktop app for yt-dlp on Windows and Linux.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔭 Next up</h3>
-      <sub><code>???</code></sub>
-      <p>Whatever small problem annoys me next. Ideas welcome — ping me on Discord.</p>
     </td>
   </tr>
 </table>
