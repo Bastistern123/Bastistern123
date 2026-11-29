@@ -44,8 +44,8 @@
 ## 📊 Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bastistern123&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1718&title_color=FF6B3D&icon_color=FF6B3D&text_color=f5e6df&ring_color=FF6B3D&border_radius=8&custom_title=GitHub%20stats" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=Bastistern123&hide_border=true&border_radius=8&background=1a1718&ring=FF6B3D&fire=F5C542&currStreakLabel=FF6B3D&sideLabels=f5e6df&currStreakNum=ffffff&sideNums=ffffff&dates=d4a373" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bastistern123&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1718&title_color=FF6B3D&icon_color=FF6B3D&text_color=f5e6df&ring_color=FF6B3D&border_radius=8&custom_title=GitHub%20stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=Bastistern123&hide_border=true&border_radius=8&background=1a1718&ring=FF6B3D&fire=F5C542&currStreakLabel=FF6B3D&sideLabels=f5e6df&currStreakNum=ffffff&sideNums=ffffff&dates=d4a373" />
 </p>
 
 <details>
