@@ -1,64 +1,71 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hi,%20I'm%20Basti%20✨&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Vibecoding%20small%20tools&descAlignY=54&descSize=16&descColor=C9A7FF" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Basti&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=I%20build%20small%20tools%20I%20actually%20use%20%E2%9C%A8&descAlignY=62&descSize=18&descColor=C9A7FF" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C9A7FF&center=true&vCenter=true&width=520&lines=Building+small+tools+for+myself+%E2%9C%A8;Desktop+apps+%2B+dashboards+%2B+data;Currently+working+on+SkyBlock+AH+Analytics+%F0%9F%8C%99" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=C9A7FF&center=true&vCenter=true&width=560&lines=Desktop+apps%2C+dashboards+%26+data+%F0%9F%8C%99;Python+on+the+backend%2C+HTML%2FCSS+up+front;Vibecoding+my+way+through+what+I+don't+know+yet" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/Bastistern123"><img src="https://img.shields.io/badge/Discord-Bastistern123-302b63?style=flat-square&logo=discord&logoColor=white&labelColor=5865F2" /></a>
+  <a href="https://open.spotify.com/user/bastistern123"><img src="https://img.shields.io/badge/Spotify-Bastistern123-302b63?style=flat-square&logo=spotify&logoColor=white&labelColor=1DB954" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Bastistern123&color=302b63&style=flat-square&label=profile+views" />
+</p>
 
+<br>
 
-### 🌌 What I'm building
+## 🌌 Projects
 
-<table align="center">
+<table>
   <tr>
-    <td><b>SkyBlock AH Analytics</b></td>
-    <td>Dashboard for Tracking Hypixel SkyBlock auction house data (Coop)</td>
+    <td width="50%" valign="top">
+      <h3>📈 SkyBlock AH Analytics</h3>
+      <sub><code>in progress</code></sub>
+      <p>Dashboard for tracking Hypixel SkyBlock auction house data for my coop — prices, trends and flips at a glance.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎵 span</h3>
+      <sub><code>Python</code></sub>
+      <p>Shows what you're playing in YouTube Music on your Discord profile — from your Android phone or your Windows/Linux PC.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⬇️ siphon</h3>
+      <sub><code>Python</code></sub>
+      <p>Save video and audio from the web without touching the command line. A friendly desktop app for yt-dlp on Windows and Linux.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔭 Next up</h3>
+      <sub><code>???</code></sub>
+      <p>Whatever small problem annoys me next. Ideas welcome — ping me on Discord.</p>
+    </td>
   </tr>
 </table>
 
----
+## 🪐 Toolbox
 
-### 🪐 I Know
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-302b63?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS-302b63?style=for-the-badge&logo=css&logoColor=1572B6" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,linux,git,vscode&theme=dark" />
 </p>
 
----
-
-### 📊 Stats
+## 📊 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Bastistern123&theme=highcontrast&hide_border=true&background=00000000" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bastistern123&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=C9A7FF&icon_color=C9A7FF&text_color=e6e1ff&rank_icon=github" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Bastistern123&hide_border=true&background=0f0c29&ring=C9A7FF&fire=C9A7FF&currStreakLabel=C9A7FF&sideLabels=e6e1ff&currStreakNum=ffffff&sideNums=ffffff&dates=9d8fc7" />
 </p>
 
----
-
 <details>
-<summary><b>🔭 A little more about me</b></summary>
+<summary><b>🌙 A little more about me</b></summary>
 <br>
 
-- 🌙 Vibecoding my way through side projects, stuff i dont know
-- 🛠️ Mostly Working on **SkyBlock AH Analytics**
-- 🎧 Probably listening to something on [YT Music] while I work
+- 🛠️ I build tools for myself first — if they're useful to others, even better
+- 🧪 Learning by doing: most of my projects start with *"how hard can it be?"*
+- 🎧 Usually coding with something playing on YouTube Music (hence **span**)
 
 </details>
 
----
-
-### 🌠 Socials
-
-<p align="left">
-  <a href="https://discord.com/users/Bastistern123">
-    <img src="https://img.shields.io/badge/Discord-@Bastistern123-302b63?style=for-the-badge&logo=discord&logoColor=5865F2" />
-  </a>
-  <a href="https://open.spotify.com/user/bastistern123">
-    <img src="https://img.shields.io/badge/Spotify-@Bastistern123-302b63?style=for-the-badge&logo=spotify&logoColor=1DB954" />
-  </a>
-</p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" />
 </p>
