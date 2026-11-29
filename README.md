@@ -56,7 +56,7 @@
 </table>
 
 <details>
-<summary><b>🐾 A little more about me</b></summary>
+<summary><b>A little more about me</b></summary>
 <br>
 
 - 🛠️ I build tools for myself first — if they're useful to others, even better
