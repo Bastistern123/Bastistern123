@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1718,50:8c2323,100:2b2b2e&height=230&section=header&text=Basti&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=I%20build%20small%20tools%20I%20actually%20use%20%E2%9C%A8&descAlignY=62&descSize=18&descColor=FF6B3D" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8c2323,50:c4402a,100:FF6B3D&height=210&section=header&text=Basti&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20small%20tools%20I%20actually%20use%20%E2%9C%A8&descAlignY=58&descSize=18&descColor=ffffff" />
 </p>
 
 <p align="center">
@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok.svg" alt="TikTok" /></a>
+  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg?v=3" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg?v=3" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok.svg?v=3" alt="TikTok" /></a>
 </p>
 
 <p align="center">
@@ -37,26 +37,16 @@
 
 ## 🪐 Toolbox
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,html,css,linux,git,vscode&theme=dark" />
 </p>
 
 ## 📊 Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bastistern123&bg_color=1a1718&color=f5e6df&line=FF6B3D&point=F5C542&area=true&area_color=8c2323&hide_border=true&radius=8&custom_title=Contributions%20over%20the%20last%2031%20days" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Bastistern123&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1718&title_color=FF6B3D&icon_color=FF6B3D&text_color=f5e6df&ring_color=FF6B3D&border_radius=8&custom_title=GitHub%20stats" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Bastistern123&hide_border=true&border_radius=8&background=1a1718&ring=FF6B3D&fire=F5C542&currStreakLabel=FF6B3D&sideLabels=f5e6df&currStreakNum=ffffff&sideNums=ffffff&dates=d4a373" />
 </p>
-
-<table align="center">
-  <tr>
-    <td valign="top" width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Bastistern123&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1718&title_color=FF6B3D&icon_color=FF6B3D&text_color=f5e6df&ring_color=FF6B3D&border_radius=8&custom_title=GitHub%20stats" />
-    </td>
-    <td valign="top" width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=Bastistern123&hide_border=true&border_radius=8&background=1a1718&ring=FF6B3D&fire=F5C542&currStreakLabel=FF6B3D&sideLabels=f5e6df&currStreakNum=ffffff&sideNums=ffffff&dates=d4a373" />
-    </td>
-  </tr>
-</table>
 
 <details>
 <summary><b>A little more about me</b></summary>
@@ -69,5 +59,5 @@
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2b2e,50:8c2323,100:1a1718&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B3D,50:c4402a,100:8c2323&height=110&section=footer" />
 </p>
