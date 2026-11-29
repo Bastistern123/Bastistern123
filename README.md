@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok.svg" alt="TikTok" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bastistern123&color=8c2323&style=flat-square&label=profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=Bastistern123&style=flat&color=FF6B3D&label=%F0%9F%91%81%20profile%20views&base=0" alt="profile views" />
 </p>
 
 <br>
