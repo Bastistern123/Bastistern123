@@ -7,9 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.com/users/Bastistern123"><img src="https://img.shields.io/badge/Discord-Bastistern123-8c2323?style=flat-square&logo=discord&logoColor=white&labelColor=5865F2" /></a>
-  <a href="https://open.spotify.com/user/bastistern123"><img src="https://img.shields.io/badge/Spotify-Bastistern123-8c2323?style=flat-square&logo=spotify&logoColor=white&labelColor=1DB954" /></a>
-  <a href="https://www.tiktok.com/@flyingbasti"><img src="https://img.shields.io/badge/TikTok-flyingbasti-8c2323?style=flat-square&logo=tiktok&logoColor=white&labelColor=000000" /></a>
+  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord.svg" alt="Discord" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify.svg" alt="Spotify" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok.svg" alt="TikTok" /></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Bastistern123&color=8c2323&style=flat-square&label=profile+views" />
 </p>
 
