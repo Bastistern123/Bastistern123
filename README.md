@@ -27,7 +27,6 @@
 ### 💬 About me
 
 - I build tools for myself first; if they help others too, even better.
-- Most projects start with *"how hard can it be?"*
 - Usually coding with YouTube Music playing (hence **span**).
 
 <p align="center">
