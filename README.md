@@ -14,13 +14,14 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| 🎧 **YouTube Music for desktop** | A fast, native YouTube Music player with a real audio engine (libmpv), synced lyrics and Discord status. No browser tab eating your RAM. | Rust · Svelte · Tauri |
 | 🎵 **span** | Shows what you're playing in YouTube Music on your Discord profile, from Android or Windows/Linux. | Python |
 | ⬇️ **siphon** | Save video and audio from the web without the command line. A friendly desktop app for yt-dlp. | Python |
 
 ### 🧰 Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,linux,git,vscode&theme=dark" alt="Python, HTML, CSS, Linux, Git, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,rust,svelte,tauri,ts,html,css,linux,git,vscode&theme=dark" alt="Python, Rust, Svelte, Tauri, TypeScript, HTML, CSS, Linux, Git, VS Code" />
 </p>
 
 ### 💬 About me
