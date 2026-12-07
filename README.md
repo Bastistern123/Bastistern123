@@ -1,6 +1,6 @@
-<h1 align="center">Hey, I'm Basti 👋</h1>
-
-<p align="center">I build small tools I actually use — desktop apps, dashboards and data.</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8c2323,50:c4402a,100:FF6B3D&height=210&section=header&text=Basti&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20small%20tools%20I%20actually%20use%20%E2%9C%A8&descAlignY=58&descSize=18&descColor=ffffff" />
+</p>
 
 <p align="center">
   <a href="https://discord.com/users/Bastistern123"><img src="assets/discord-btn.svg" alt="Discord" /></a>&nbsp;&nbsp;
@@ -28,3 +28,7 @@
 - I build tools for myself first; if they help others too, even better.
 - Most projects start with *"how hard can it be?"*
 - Usually coding with YouTube Music playing (hence **span**).
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B3D,50:c4402a,100:8c2323&height=110&section=footer" />
+</p>
