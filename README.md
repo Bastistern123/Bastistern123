@@ -9,7 +9,7 @@ If they help you too, even better.
 
 <br>
 
-<p><img src="assets/youtube-music.jpg" width="100%" alt="YouTube Music for desktop, showing new albums and top songs"></p>
+<p><img src="assets/youtube-music.jpg" width="100%" alt="YouTube Music for desktop, playing a song with its cover and synced lyrics"></p>
 
 **YouTube Music for desktop** is a fast, native player with its own audio engine, synced lyrics and Discord status, so no browser tab eats your RAM. For Windows, with Linux on the way. Built with Rust, Svelte and Tauri. *Private for now.*
 
