@@ -28,4 +28,4 @@ I'm vibecoding my way through what I don't know yet. If my tools help you too, e
   </tr>
 </table>
 
-I work in Python, Rust, Svelte and TypeScript, usually with YouTube Music playing (hence span).
+I vibecode in Python, Rust, Svelte and TypeScript, usually with YouTube Music playing (hence span).
