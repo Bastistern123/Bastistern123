@@ -1,34 +1,36 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8c2323,50:c4402a,100:FF6B3D&height=210&section=header&text=Basti&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=I%20build%20small%20tools%20I%20actually%20use%20%E2%9C%A8&descAlignY=58&descSize=18&descColor=ffffff" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Bastistern123, with a star as the dot of the i, above a line that turns into an arch and a siphon">
+</picture>
 
-<p align="center">
-  <a href="https://discord.com/users/Bastistern123"><img src="assets/discord-btn.svg" alt="Discord" /></a>&nbsp;&nbsp;
-  <a href="https://open.spotify.com/user/bastistern123"><img src="assets/spotify-btn.svg" alt="Spotify" /></a>&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@flyingbasti"><img src="assets/tiktok-btn.svg" alt="TikTok" /></a>
-</p>
+### I build small tools I actually use.
 
----
+If they help you too, even better.
 
-### 🔧 Projects
+<br>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| 🎧 **YouTube Music for desktop** | A fast, native YouTube Music player with a real audio engine (libmpv), synced lyrics and Discord status. No browser tab eating your RAM. | Rust · Svelte · Tauri |
-| 🎵 **span** | Shows what you're playing in YouTube Music on your Discord profile, from Android or Windows/Linux. | Python |
-| ⬇️ **siphon** | Save video and audio from the web without the command line. A friendly desktop app for yt-dlp. | Python |
+<p><img src="assets/youtube-music.jpg" width="100%" alt="YouTube Music for desktop, showing new albums and top songs"></p>
 
-### 🧰 Toolbox
+**YouTube Music for desktop** is a fast, native player with its own audio engine, synced lyrics and Discord status, so no browser tab eats your RAM. For Windows, with Linux on the way. Built with Rust, Svelte and Tauri. *Private for now.*
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/span.png" width="100%" alt="span, a lightweight RPC bridge">
+      <p><b>span</b> shows what you're playing in YouTube Music on your Discord profile, from your Android phone or your PC. Built with Python. <i>Private for now.</i></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/siphon.png" width="100%" alt="Siphon, save video and audio from the web">
+      <p><b>siphon</b> saves video and audio from the web without the command line. For Windows and Linux. Built with Python. <i>Private for now.</i></p>
+    </td>
+  </tr>
+</table>
+
+I work in Python, Rust, Svelte and TypeScript, usually with YouTube Music playing (hence span).
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,rust,svelte,tauri,ts,html,css,linux,git,vscode&theme=dark" alt="Python, Rust, Svelte, Tauri, TypeScript, HTML, CSS, Linux, Git, VS Code" />
-</p>
-
-### 💬 About me
-
-- I build tools for myself first; if they help others too, even better.
-- Usually coding with YouTube Music playing (hence **span**).
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B3D,50:c4402a,100:8c2323&height=110&section=footer" />
+  <a href="https://open.spotify.com/user/bastistern123"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-dark.svg"><img src="assets/spotify-light.svg" height="32" alt="Spotify"></picture></a>&emsp;
+  <a href="https://www.tiktok.com/@flyingbasti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiktok-dark.svg"><img src="assets/tiktok-light.svg" height="32" alt="TikTok"></picture></a>
 </p>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 36 1316 392" width="1316" height="392" role="img" aria-labelledby="t">
+<title id="t">Bastistern123, with a star as the dot of the i, above a line that turns into an arch and a siphon</title>
+<style>
+.l{fill:none;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;animation:draw 1s cubic-bezier(.45,.1,.4,1) backwards}
+.k{stroke:#f0f6fc}.r{stroke:#ff3347}.b{stroke:#6d8bff}
+.s0{animation-duration:0.42s;animation-delay:0.15s}.s1{animation-duration:0.30s;animation-delay:0.53s}.s2{animation-duration:0.24s;animation-delay:0.80s}.s3{animation-duration:0.18s;animation-delay:1.01s}.s4{animation-duration:0.12s;animation-delay:1.18s}.s5{animation-duration:0.24s;animation-delay:1.28s}.s6{animation-duration:0.18s;animation-delay:1.50s}.s7{animation-duration:0.24s;animation-delay:1.66s}.s8{animation-duration:0.18s;animation-delay:1.88s}.s9{animation-duration:0.24s;animation-delay:2.04s}.s10{animation-duration:0.18s;animation-delay:2.26s}.s11{animation-duration:0.24s;animation-delay:2.42s}.s12{animation-duration:0.30s;animation-delay:2.63s}.s13{animation-duration:0.42s;animation-delay:2.90s}.s14{animation-duration:0.24s;animation-delay:3.28s}.s15{animation-duration:0.42s;animation-delay:3.50s}
+.p{animation:pop .3s ease-out backwards}
+.drop{animation:fall .6s cubic-bezier(.5,0,.8,.6) 3.88s backwards}
+.fx{animation:fx 1.5s cubic-bezier(.2,.6,.25,1) 0.18s backwards}
+.fy{animation:fy 1.5s cubic-bezier(.45,0,.3,1) 0.18s backwards}
+.fs{animation:fs 1.5s cubic-bezier(.2,.6,.25,1) 0.18s backwards}
+.turn{animation:turn 5s cubic-bezier(.6,0,.3,1) 2.28s infinite}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:0}1%{opacity:1}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes pop{from{opacity:0}}
+@keyframes fall{from{opacity:0;transform:translateY(-34px)}40%{opacity:1}}
+@keyframes fx{from{transform:translateX(780px)}}
+@keyframes fy{from{transform:translateY(150px)}}
+@keyframes fs{from{opacity:0;transform:rotate(432deg) scale(.4)}25%{opacity:1}}
+@keyframes turn{0%{transform:none}25%{transform:rotate(36deg) scale(1.16)}50%,100%{transform:rotate(72deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path class="l s0 k" pathLength="1" d="M40 210V70H84a34 34 0 0 1 0 68H40H92a36 36 0 0 1 0 72H40"/>
+<path class="l s1 k" pathLength="1" d="M256 164a46 46 0 1 0 -92 0a46 46 0 1 0 92 0M256 118V210"/>
+<path class="l s2 k" pathLength="1" d="M358 134C350 122 338 117 324 117C306 117 294 126 294 140C294 156 308 160 326 163C346 166 360 172 360 188C360 202 346 211 326 211C310 211 298 205 291 193"/>
+<path class="l s3 k" pathLength="1" d="M412 78V178a32 32 0 0 0 32 32M386 120H440"/>
+<path class="l s4 k" pathLength="1" d="M488 122V210"/>
+<path class="l s5 k" pathLength="1" d="M600 134C592 122 580 117 566 117C548 117 536 126 536 140C536 156 550 160 568 163C588 166 602 172 602 188C602 202 588 211 568 211C552 211 540 205 533 193"/>
+<path class="l s6 k" pathLength="1" d="M654 78V178a32 32 0 0 0 32 32M628 120H682"/>
+<path class="l s7 k" pathLength="1" d="M724 164H816a46 46 0 1 0 -13.5 32.5"/>
+<path class="l s8 k" pathLength="1" d="M860 118V210M860 160a42 42 0 0 1 42 -42h4"/>
+<path class="l s9 k" pathLength="1" d="M944 118V210M944 160a40 40 0 0 1 80 0V210"/>
+<path class="l s10 k" pathLength="1" d="M1072 98L1106 70V210"/>
+<path class="l s11 k" pathLength="1" d="M1150 108a38 38 0 0 1 76 0C1226 140 1178 170 1150 210H1228"/>
+<path class="l s12 k" pathLength="1" d="M1268 88C1276 76 1289 70 1302 70a33 33 0 0 1 0 66h-10M1302 136a37 37 0 0 1 0 74C1285 210 1272 202 1265 189"/>
+<path class="l s13 k" pathLength="1" d="M40 336H700"/>
+<path class="l s14 b" pathLength="1" d="M700 336a52 52 0 0 1 104 0"/>
+<path class="l s15 k" pathLength="1" d="M804 336H1240a22 22 0 0 0 22 -22V282a30 30 0 0 1 60 0V360"/>
+<g transform="translate(488 76)"><g class="fx"><g class="fy"><g class="fs"><path class="turn" d="M0.0 -22.0L6.2 -8.5L20.9 -6.8L10.0 3.2L12.9 17.8L0.0 10.5L-12.9 17.8L-10.0 3.2L-20.9 -6.8L-6.2 -8.5Z" fill="#ffc83d" stroke="#ffc83d" stroke-width="7" stroke-linejoin="round"/></g></g></g></g>
+<g class="p" style="animation-delay:3.30s" fill="#0d1117" stroke="#f0f6fc" stroke-width="7"><circle cx="700" cy="336" r="14"/><circle cx="804" cy="336" r="14"/></g>
+<path class="drop" fill="#e3a44a" d="M1322 380C1322 380 1308 397 1308 407A14 14 0 0 0 1336 407C1336 397 1322 380 1322 380Z"/>
+</svg>
