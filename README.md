@@ -5,7 +5,7 @@
 
 ### I build small tools I actually use.
 
-If they help you too, even better.
+I'm vibecoding my way through what I don't know yet. If my tools help you too, even better.
 
 <br>
 
