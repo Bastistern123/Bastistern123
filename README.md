@@ -31,6 +31,7 @@ If they help you too, even better.
 I work in Python, Rust, Svelte and TypeScript, usually with YouTube Music playing (hence span).
 
 <p>
+  <a href="https://discord.com/users/648941560540561410"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/discord-dark.svg"><img src="assets/discord-light.svg" height="32" alt="Discord"></picture></a>&emsp;
   <a href="https://open.spotify.com/user/bastistern123"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spotify-dark.svg"><img src="assets/spotify-light.svg" height="32" alt="Spotify"></picture></a>&emsp;
   <a href="https://www.tiktok.com/@flyingbasti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiktok-dark.svg"><img src="assets/tiktok-light.svg" height="32" alt="TikTok"></picture></a>
 </p>
