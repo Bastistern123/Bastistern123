@@ -10,7 +10,7 @@
 
 <br clear="left">
 
-<img src="assets/player-lyrics.webp" width="100%" alt="The player showing a song, with its cover on the left and synced lyrics on the right">
+<img src="assets/player-cover.svg" width="100%" alt="YouTube Music for desktop: a player with lyrics that move. Lyrics light up word by word above the player controls. Unofficial client.">
 
 <sub>Windows, with Linux on the way. Rust, Svelte and Tauri.</sub>
 
@@ -24,15 +24,7 @@
 
 <br clear="left">
 
-<table>
-  <tr>
-    <td width="38%" rowspan="2" align="center"><img src="assets/span-app.webp" width="100%" alt="The Android app with the current song and the connected computers"></td>
-    <td align="center"><img src="assets/span-card.png" width="100%" alt="The card on a Discord profile with cover, song, artist, album and time"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/span-status.png" width="62%" alt="The status window on the PC, connected and receiving music"></td>
-  </tr>
-</table>
+<img src="assets/span-cover.svg" width="100%" alt="span: your music, on your Discord profile. A song travels over an arch from your phone to Discord and shows up there as a card.">
 
 <sub>Android, Windows and Linux. Python, Java and JavaScript.</sub>
 
