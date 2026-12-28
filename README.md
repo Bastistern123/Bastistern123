@@ -1,31 +1,57 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Bastistern123, with a star as the dot of the i, above a line that turns into an arch and a siphon">
-</picture>
-
-### I build small tools I actually use.
-
-I'm vibecoding my way through what I don't know yet. If my tools help you too, even better.
+<img src="assets/lyrics.svg" width="100%" alt="Synced lyrics, lighting up word by word: Hi, I'm Basti. I build small tools that I actually use. One plays my music. One tells Discord about it. One saves what I'd lose. I learn it as I go, with the volume up.">
 
 <br>
 
-<p><img src="assets/youtube-music.jpg" width="100%" alt="YouTube Music for desktop, playing a song with its cover and synced lyrics"></p>
+### One plays my music
 
-**YouTube Music for desktop** is a fast, native player with its own audio engine, synced lyrics and Discord status, so no browser tab eats your RAM. For Windows, with Linux on the way. Built with Rust, Svelte and Tauri. *Private for now.*
+<img align="left" src="assets/player.svg" width="84" alt="">
+
+**YouTube Music for desktop** is a fast, native player with its own audio engine, so no browser tab eats your RAM. The lyrics move word by word, like the ones up there. It also has offline downloads and Discord status built in.
+
+<br clear="left">
+
+<img src="assets/player-lyrics.jpg" width="100%" alt="The player showing a song, with its cover on the left and synced lyrics on the right">
+
+<sub>Windows, with Linux on the way. Rust, Svelte and Tauri.</sub>
 
 <br>
+
+### One tells Discord about it
+
+<img align="left" src="assets/span.svg" width="84" alt="">
+
+**span** shows what you're playing in YouTube Music on your Discord profile, from your Android phone or your browser. It needs no Discord login and no bot, and every device has a pause switch.
+
+<br clear="left">
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/span.png" width="100%" alt="span, a lightweight RPC bridge">
-      <p><b>span</b> shows what you're playing in YouTube Music on your Discord profile, from your Android phone or your PC. Built with Python. <i>Private for now.</i></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/siphon.png" width="100%" alt="Siphon, save video and audio from the web">
-      <p><b>siphon</b> saves video and audio from the web without the command line. For Windows and Linux. Built with Python. <i>Private for now.</i></p>
-    </td>
+    <td width="38%" rowspan="2" align="center"><img src="assets/span-app.gif" width="100%" alt="The Android app with the current song and the connected computers"></td>
+    <td align="center"><img src="assets/span-card.png" width="100%" alt="The card on a Discord profile with cover, song, artist, album and time"></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/span-status.png" width="62%" alt="The status window on the PC, connected and receiving music"></td>
   </tr>
 </table>
 
-I vibecode in Python, Rust, Svelte and TypeScript, usually with YouTube Music playing (hence span).
+<sub>Android, Windows and Linux. Python, Java and JavaScript.</sub>
+
+<br>
+
+### One saves what I'd lose
+
+<img align="left" src="assets/siphon.svg" width="84" alt="">
+
+**siphon** saves video and audio from the web without the command line. Paste a link, pick MP4 or MP3, press Download. It takes whole playlists too, and keeps the cover, title and chapters. Subtitles and SponsorBlock work as well.
+
+<br clear="left">
+
+<img src="assets/siphon-cover.png" width="100%" alt="siphon with MP4, MP3 and Custom formats and a download at 64 percent">
+
+<sub>Windows and Linux. Python, on top of yt-dlp.</sub>
+
+<br>
+
+### I learn it as I go
+
+I'm vibecoding my way through what I don't know yet. All three repos are private for now. If my tools help you too one day, even better.
