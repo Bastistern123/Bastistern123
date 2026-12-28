@@ -38,7 +38,7 @@
 
 <br clear="left">
 
-<img src="assets/siphon-cover.png" width="100%" alt="siphon with MP4, MP3 and Custom formats and a download at 64 percent">
+<img src="assets/siphon-cover.svg" width="100%" alt="siphon: save video and audio from the web. MP3 is picked and a download runs from 0 to 100 percent.">
 
 <sub>Windows and Linux. Python, on top of yt-dlp.</sub>
 
