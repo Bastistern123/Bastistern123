@@ -46,4 +46,4 @@
 
 ### I learn it as I go
 
-I'm vibecoding my way through what I don't know yet. All three repos are private for now. If my tools help you too one day, even better.
+I'm vibecoding my way through what I don't know yet. All three of my Projects are private.
