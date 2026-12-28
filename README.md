@@ -10,7 +10,7 @@
 
 <br clear="left">
 
-<img src="assets/player-lyrics.jpg" width="100%" alt="The player showing a song, with its cover on the left and synced lyrics on the right">
+<img src="assets/player-lyrics.webp" width="100%" alt="The player showing a song, with its cover on the left and synced lyrics on the right">
 
 <sub>Windows, with Linux on the way. Rust, Svelte and Tauri.</sub>
 
@@ -26,7 +26,7 @@
 
 <table>
   <tr>
-    <td width="38%" rowspan="2" align="center"><img src="assets/span-app.gif" width="100%" alt="The Android app with the current song and the connected computers"></td>
+    <td width="38%" rowspan="2" align="center"><img src="assets/span-app.webp" width="100%" alt="The Android app with the current song and the connected computers"></td>
     <td align="center"><img src="assets/span-card.png" width="100%" alt="The card on a Discord profile with cover, song, artist, album and time"></td>
   </tr>
   <tr>
